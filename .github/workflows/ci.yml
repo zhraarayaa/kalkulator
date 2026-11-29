@@ -23,4 +23,7 @@ jobs:
       -name: Jalankan testing menggunakan bun
         run: bun test
 
+      -name: build project
+        run: bun build
+
         
