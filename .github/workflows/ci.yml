@@ -23,5 +23,5 @@ jobs:
         run: bun test
 
       - name: build project
-        run: bun build
+        run: bun run build
 
