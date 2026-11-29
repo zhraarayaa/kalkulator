@@ -2,7 +2,7 @@ name: Belajar CI
 
 on:
   push:
-    branches: [ master]
+    branches: [ main]
 
 jobs:
   build:
@@ -17,4 +17,10 @@ jobs:
         with:
           bun-version: 1.0.0
 
+      -name: Install dependencies bun
+        run: bun install
       
+      -name: Jalankan testing menggunakan bun
+        run: bun test
+
+        
